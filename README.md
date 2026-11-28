@@ -55,19 +55,13 @@ The cleaned dataset contains 32,537 records.
 - Filtered dataset download.
 
 ## Project Structure
-```text
 adult-census-income-analysis/
 │
-├── data/
-│   └── adult_income_cleaned.csv
-│
-├── notebooks/
-│   └── Adult_Census_Income_EDA.ipynb
-│
+├── Adult_Census_Income_EDA.ipynb
+├── adult_income_cleaned.csv
 ├── app.py
 ├── requirements.txt
 └── README.md
-```
 
 ## How to Run the Dashboard
 
