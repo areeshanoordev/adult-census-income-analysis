@@ -54,8 +54,7 @@ The cleaned dataset contains 32,537 records.
 - Custom heatmaps.
 - Dataset preview and statistical summary.
 - Filtered dataset download.
-
-- ```
+ ```
 
 ## How to Run the Dashboard
 
