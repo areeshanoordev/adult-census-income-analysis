@@ -27,7 +27,8 @@ The main objective is to understand how factors such as age, education, occupati
 ## Data Cleaning
 The following steps were performed:
 - Checked the dataset structure and data types.
-- Replaced missing value markers (?) with Unknown.
+- Replaced '?' markers with missing values.
+- Filled missing categorical values with 'Unknown'.
 - Removed 24 duplicate records.
 - Checked potential outliers.
 - Created age groups and working-hour groups.
@@ -55,14 +56,14 @@ The cleaned dataset contains 32,537 records.
 - Filtered dataset download.
 
 ## Project Structure
+
+```text
 adult-census-income-analysis/
-│
 ├── Adult_Census_Income_EDA.ipynb
 ├── adult_income_cleaned.csv
 ├── app.py
 ├── requirements.txt
 └── README.md
-
 ## How to Run the Dashboard
 
 Install the required libraries:
