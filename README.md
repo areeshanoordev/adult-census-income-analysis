@@ -63,8 +63,7 @@ adult-census-income-analysis/
 ├── adult_income_cleaned.csv
 ├── app.py
 ├── requirements.txt
-└── README.md```
-
+└── README.md
 Run the application:
 
 ```bash
