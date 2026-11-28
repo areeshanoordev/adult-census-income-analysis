@@ -63,14 +63,7 @@ adult-census-income-analysis/
 ├── adult_income_cleaned.csv
 ├── app.py
 ├── requirements.txt
-└── README.md
-## How to Run the Dashboard
-
-Install the required libraries:
-
-```bash
-pip install -r requirements.txt
-```
+└── README.md```
 
 Run the application:
 
