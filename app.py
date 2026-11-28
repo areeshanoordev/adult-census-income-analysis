@@ -527,21 +527,31 @@ with tab2:
         normalize="index"
     ) * 100
 
-    education_income = education_income.round(2)
     education_income = education_income.reindex(
-      columns=["<=50K", ">50K"],
-      fill_value=0
-)
-    if ">50K" in education_income.columns:
-        education_income = education_income.sort_values(
-          ">50K",
-            ascending=False
+        columns=["<=50K", ">50K"],
+        fill_value=0
+    ).round(2)
+
+    education_income = education_income.sort_values(
+        ">50K",
+        ascending=False
+    )
+
+    education_income_long = (
+        education_income
+        .reset_index()
+        .melt(
+            id_vars="education",
+            var_name="Income Category",
+            value_name="Percentage"
         )
+    )
 
     fig = px.bar(
-        education_income.reset_index(),
+        education_income_long,
         x="education",
-        y=["<=50K", ">50K"],
+        y="Percentage",
+        color="Income Category",
         title="Income Percentage by Education Level",
         barmode="stack",
         color_discrete_sequence=CHART_COLOURS
@@ -554,6 +564,13 @@ with tab2:
     )
 
     show_chart(fig, 500)
+
+    st.write("Education and income percentage table:")
+
+    st.dataframe(
+        education_income,
+        use_container_width=True
+    )
 
     st.write("Education and income percentage table:")
 
