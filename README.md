@@ -55,16 +55,7 @@ The cleaned dataset contains 32,537 records.
 - Dataset preview and statistical summary.
 - Filtered dataset download.
 
-## Project Structure
-
-```text
-adult-census-income-analysis/
-├── Adult_Census_Income_EDA.ipynb
-├── adult_income_cleaned.csv
-├── app.py
-├── requirements.txt
-└── README.md
-```
+- ```
 
 ## How to Run the Dashboard
 
@@ -79,9 +70,5 @@ Run the application:
 ```bash
 streamlit run app.py
 ```
-
-## Important Note
-
-This dataset represents historical US Census records from 1994. The analysis identifies associations within the dataset and does not establish causation or represent current income trends.
 
 
