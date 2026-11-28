@@ -55,7 +55,6 @@ The cleaned dataset contains 32,537 records.
 - Dataset preview and statistical summary.
 - Filtered dataset download.
 
-
 ## Project Structure
 
 ```text
@@ -82,4 +81,7 @@ streamlit run app.py
 ```
 
 ## Important Note
+
 This dataset represents historical US Census records from 1994. The analysis identifies associations within the dataset and does not establish causation or represent current income trends.
+
+
