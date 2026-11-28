@@ -528,14 +528,13 @@ with tab2:
     ) * 100
 
     education_income = education_income.round(2)
-education_income = education_income.reindex(
-    columns=["<=50K", ">50K"],
-    fill_value=0
+    education_income = education_income.reindex(
+      columns=["<=50K", ">50K"],
+      fill_value=0
 )
     if ">50K" in education_income.columns:
-
         education_income = education_income.sort_values(
-            ">50K",
+          ">50K",
             ascending=False
         )
 
