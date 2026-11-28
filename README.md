@@ -79,7 +79,6 @@ Run the application:
 ```bash
 streamlit run app.py
 ```
-
 ## Important Note
 
 This dataset represents historical US Census records from 1994. The analysis identifies associations within the dataset and does not establish causation or represent current income trends.
