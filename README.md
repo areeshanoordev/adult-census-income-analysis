@@ -63,13 +63,17 @@ adult-census-income-analysis/
 ├── adult_income_cleaned.csv
 ├── app.py
 ├── requirements.txt
-└── README.md '''
+└── README.md
+```
+
 ## How to Run the Dashboard
 
 Install the required libraries:
 
 ```bash
 pip install -r requirements.txt
+```
+
 Run the application:
 
 ```bash
@@ -78,3 +82,5 @@ streamlit run app.py
 
 ## Important Note
 This dataset represents historical US Census records from 1994. The analysis identifies associations within the dataset and does not establish causation or represent current income trends.
+
+ends.
